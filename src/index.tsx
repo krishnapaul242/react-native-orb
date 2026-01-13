@@ -1,3 +1,4 @@
-export function multiply(a: number, b: number): number {
-  return a * b;
-}
+export { GlassOrb } from './components/GlassOrb';
+export * from './types';
+export * from './presets';
+export { shaderCache } from './shaders/ShaderCache';
